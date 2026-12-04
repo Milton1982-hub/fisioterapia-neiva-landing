@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="es-CO" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{TITLE}}</title>
+  <meta name="description" content="{{DESCRIPTION}}" />
+  <meta name="theme-color" content="{{THEME_COLOR}}" />
+  <meta name="robots" content="noindex, nofollow" data-robots />
+  <link rel="canonical" href="{{CANONICAL}}" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="{{OG_TITLE}}" />
+  <meta property="og:description" content="{{OG_DESCRIPTION}}" />
+  <meta property="og:image" content="{{OG_IMAGE}}" />
+  <meta property="og:image:alt" content="{{OG_IMAGE_ALT}}" />
+  <meta property="og:locale" content="{{OG_LOCALE}}" />
+  <meta property="og:url" content="{{CANONICAL}}" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/fonts/inter-400-700-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/instrument-serif-regular-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/sections.css" />
+
+  <script>
+    // La página funciona sin JS. Solo se oculta el menú móvil cuando JS está disponible.
+    document.documentElement.classList.replace("no-js", "js");
+    window.addEventListener("load", () => {
+      window.setTimeout(() => {
+        if (!window.__lpReady) {
+          document.querySelectorAll(".reveal").forEach((el) => el.classList.add("is-in"));
+        }
+      }, 1400);
+    });
+  </script>
+
+  <script type="application/ld+json" id="structuredData">{}</script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <aside class="preview-bar" data-preview aria-label="Aviso de vista previa" hidden>
+    <div class="container preview-bar__inner">
+      <span class="preview-bar__dot" aria-hidden="true"></span>
+      <p>
+        <strong>Vista previa.</strong> Revisa los datos pendientes en
+        <code>assets/js/site.config.js</code> antes de publicar.
+      </p>
+      <a href="#contacto">Ver contacto</a>
+    </div>
+  </aside>
+
+  <noscript>
+    <div class="container notice" style="margin-block: 1rem">
+      <p>
+        Este sitio usa JavaScript para el menú, la animación del hero y el formulario. También puedes
+        escribirnos directamente por WhatsApp al número que aparece en la sección de contacto.
+      </p>
+      <p>
+        <a href="#servicios">Servicios</a> · <a href="#enfoque">Enfoque</a> ·
+        <a href="#proceso">Proceso</a> · <a href="#preguntas">Preguntas</a> ·
+        <a href="#contacto">Contacto</a>
+      </p>
+    </div>
+  </noscript>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M6.5 26V15.5a9.5 9.5 0 0 1 19 0V26" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+            <path d="M16 26V13" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+            <circle cx="16" cy="26" r="2.2" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name" data-site="name">EDWIN FISIOTERAPIA</span>
+          <span class="brand__tag" data-site="tagline">Movimiento y recuperación</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="siteNav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#enfoque">Enfoque</a></li>
+          <li><a href="#proceso">Proceso</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
+        </ul>
+        <div class="nav__cta">
+          <a class="btn btn--primary" href="https://wa.me/573165537861" data-wa="header" data-service="general">
+            Agendar evaluación
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </a>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn--primary header-cta" href="https://wa.me/573165537861" data-wa="header" data-service="general">
+          Agendar
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+        </a>
+        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Abrir menú">
+          <span class="nav-toggle__bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow reveal">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            Fisioterapia presencial en <span data-site="city">Neiva</span>
+          </p>
+
+          <h1 class="hero__title reveal">
+            Vuelve a <em>moverte</em> sin que el dolor decida por ti.
+          </h1>
+
+          <p class="lead hero__lead reveal">
+            Evaluación individual, tratamiento y seguimiento para recuperar movilidad y volver a lo
+            que te importa. Sin fórmulas iguales para todos.
+          </p>
+
+          <div class="hero__actions reveal">
+            <a class="btn btn--primary btn--lg" href="https://wa.me/573165537861" data-wa="hero" data-service="general">
+              <svg class="icon-wa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 11.6a8.4 8.4 0 0 1-12.4 7.5L4 20.5l1.4-4.4A8.4 8.4 0 1 1 21 11.6Z" /><path d="M8.6 8.4c.2-.4.4-.4.7-.4h.4c.2 0 .3.1.4.4l.7 1.6c.1.2 0 .4-.1.6l-.4.5c-.1.2-.2.3 0 .6.4.7 1.1 1.4 1.9 1.8.2.1.4.1.5-.1l.6-.6c.1-.2.3-.2.5-.1l1.4.7c.2.1.3.2.3.4 0 .2-.1.8-.4 1.2-.3.4-1 .7-1.7.7-1.4-.2-3.2-1.2-4.4-2.8-1-1.4-1.3-2.5-1.1-3.2.1-.4.3-.8.6-1.1Z" fill="currentColor" stroke="none" /></svg>
+              Agendar evaluación por WhatsApp
+            </a>
+            <a class="link-arrow" href="#servicios">
+              Ver servicios
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </a>
+          </div>
+
+          <ul class="hero__trust reveal">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+              Evaluación antes del tratamiento
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+              Plan con objetivos claros
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+              Seguimiento de tu progreso
+            </li>
+          </ul>
+
+          <p class="hero__note reveal">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-site="responseNote">Te responde una persona, no un bot.</span>
+          </p>
+        </div>
+
+        <div class="hero__media reveal">
+          <div class="hero__tag hero__tag--place">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z" /><circle cx="12" cy="10" r="2.5" /></svg>
+            Neiva · Huila
+          </div>
+
+          <div class="motion-panel motion-panel--holo" id="movimiento" data-holo>
+            <div class="motion-panel__glow" aria-hidden="true"></div>
+
+            <div class="motion-panel__head">
+              <span>Mapa de zonas</span>
+              <span class="motion-panel__scale">7 zonas</span>
+            </div>
+
+            <div class="holo-stage" data-holo-stage>
+              <canvas class="holo-gl" data-holo-gl role="img" aria-label="Holograma del cuerpo humano con articulaciones iluminadas"></canvas>
+              <canvas class="holo-fx" data-holo-fx aria-hidden="true"></canvas>
+            </div>
+
+            <div class="holo-zones" data-holo-zones role="group" aria-label="Zonas de tratamiento"></div>
+
+            <p class="holo-info" data-holo-info aria-live="polite"></p>
+          </div>
+          <div class="hero__tag hero__tag--note">
+            <span>01</span>
+            <p><strong>Primero te evaluamos.</strong> El plan viene después.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero__ruler" aria-hidden="true">
+        <span class="hero__ruler-label">Movilidad</span>
+        <div class="hero__ruler-track">
+          <span>0°</span>
+          <span>45°</span>
+          <span>90°</span>
+          <span>135°</span>
+          <span>180°</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust" aria-label="Cómo trabajamos">
+      <div class="container trust__grid">
+        <div class="trust__item">
+          <span class="trust__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 4h8l2 3v13H6V7z" /><path d="M9 10h6M9 14h4" /></svg>
+          </span>
+          <div>
+            <strong>Evaluación individual</strong>
+            <span>Tu caso se valora antes de proponer un tratamiento.</span>
+          </div>
+        </div>
+        <div class="trust__item">
+          <span class="trust__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 18c3-8 6-8 8-4s4 4 8-4" /><circle cx="4" cy="18" r="1.4" /><circle cx="20" cy="10" r="1.4" /></svg>
+          </span>
+          <div>
+            <strong>Tratamiento progresivo</strong>
+            <span>Avanzamos según tu respuesta, no según un molde.</span>
+          </div>
+        </div>
+        <div class="trust__item">
+          <span class="trust__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19V5M4 19h16" /><path d="m7 14 3-3 3 2 5-6" /></svg>
+          </span>
+          <div>
+            <strong>Objetivos medibles</strong>
+            <span>Sabemos qué queremos recuperar y cómo saber si avanzas.</span>
+          </div>
+        </div>
+        <div class="trust__item">
+          <span class="trust__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.6a8.4 8.4 0 0 1-12.4 7.5L4 20.5l1.4-4.4A8.4 8.4 0 1 1 21 11.6Z" /></svg>
+          </span>
+          <div>
+            <strong>Comunicación directa</strong>
+            <span>Puedes preguntar lo que necesites durante el proceso.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section problem" id="problema">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">El punto de partida</p>
+          <h2>No se trata solo de que duela. Se trata de lo que dejas de hacer.</h2>
+          <p class="lead">
+            Una molestia que se repite, una lesión que no termina de sanar o el miedo a volver a
+            entrenar. Ponerle nombre a lo que te limita ya es empezar.
+          </p>
+        </div>
+
+        <div class="problem__grid">
+          <article class="problem-card reveal">
+            <span class="problem-card__num">01</span>
+            <h3>“Ya me acostumbré a vivir con dolor.”</h3>
+            <p>
+              La espalda, el cuello o el hombro llevan meses recordándote que algo no está bien.
+              Descansar alivia un rato, pero el problema vuelve.
+            </p>
+            <span class="problem-card__foot">Dolor que ya forma parte de tu rutina</span>
+          </article>
+
+          <article class="problem-card problem-card--accent reveal">
+            <span class="problem-card__num">02</span>
+            <h3>“No sé si ya puedo volver a entrenar.”</h3>
+            <p>
+              Una lesión te sacó del deporte y el miedo a recaer pesa más que las ganas de volver.
+              Necesitas un regreso con criterio, no una apuesta.
+            </p>
+            <span class="problem-card__foot">Lesiones que frenan tu actividad</span>
+          </article>
+
+          <article class="problem-card reveal">
+            <span class="problem-card__num">03</span>
+            <h3>“Salí de cirugía y no sé por dónde empezar.”</h3>
+            <p>
+              Quieres recuperar movilidad y fuerza, pero no tienes claro qué puedes hacer, con qué
+              intensidad ni en qué orden.
+            </p>
+            <span class="problem-card__foot">Recuperación después de una cirugía</span>
+          </article>
+        </div>
+
+        <div class="problem__close reveal">
+          <p>
+            Estas frases describen situaciones frecuentes, no testimonios de pacientes. Si te
+            reconoces en alguna, escríbenos: no necesitas tener un diagnóstico para pedir
+            orientación.
+          </p>
+          <a class="link-arrow" href="https://wa.me/573165537861" data-wa="problem" data-service="orientacion">
+            Contar mi caso
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface services" id="servicios">
+      <div class="container">
+        <div class="services__head">
+          <div class="section-head reveal">
+            <p class="eyebrow">Servicios</p>
+            <h2>Fisioterapia para volver a tu rutina.</h2>
+            <p class="lead">
+              No todos los casos necesitan lo mismo. Estos son los frentes que trabajamos; el plan
+              concreto sale de tu evaluación.
+            </p>
+          </div>
+          <a class="link-arrow reveal" href="https://wa.me/573165537861" data-wa="service" data-service="general">
+            Consultar mi caso
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </a>
+        </div>
+
+        <div class="services__grid">
+          <article class="service reveal">
+            <div class="service__top">
+              <span class="service__num">01</span>
+              <span class="service__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v18M5 8c2.5 0 4 1.2 7 4 3-2.8 4.5-4 7-4" /><path d="M5 16c2.5 0 4-1.2 7-4 3 2.8 4.5 4 7 4" /></svg>
+              </span>
+            </div>
+            <h3>Dolor musculoesquelético</h3>
+            <p>
+              Espalda, cuello, hombro o rodilla. Buscamos qué está limitando tu movimiento y cómo
+              recuperar capacidad, no solo tapar el síntoma.
+            </p>
+            <ul class="service__tags">
+              <li>Espalda y cuello</li>
+              <li>Hombro</li>
+              <li>Rodilla</li>
+            </ul>
+            <a class="service__link" href="https://wa.me/573165537861" data-wa="service" data-service="dolor" data-wa-extra="Servicio de interés: dolor musculoesquelético">
+              Consultar por dolor
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </a>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__top">
+              <span class="service__num">02</span>
+              <span class="service__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 17c4-1 6-4 8-9 2 5 4 8 8 9" /><path d="M7 21h10M12 8V3" /><circle cx="12" cy="3" r="1.2" /></svg>
+              </span>
+            </div>
+            <h3>Rehabilitación deportiva</h3>
+            <p>
+              Para volver a entrenar con fuerza, control y confianza. Trabajamos el retorno por
+              etapas y con criterios claros, no solo por sensación.
+            </p>
+            <ul class="service__tags">
+              <li>Esguinces</li>
+              <li>Tendinopatías</li>
+              <li>Retorno deportivo</li>
+            </ul>
+            <a class="service__link" href="https://wa.me/573165537861" data-wa="service" data-service="deportiva" data-wa-extra="Servicio de interés: rehabilitación deportiva">
+              Consultar por lesión deportiva
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </a>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__top">
+              <span class="service__num">03</span>
+              <span class="service__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v18M5 12h14" /><circle cx="12" cy="12" r="8" /></svg>
+              </span>
+            </div>
+            <h3>Rehabilitación postoperatoria</h3>
+            <p>
+              Acompañamiento progresivo después de una cirugía para recuperar movilidad y fuerza,
+              respetando los tiempos y las indicaciones de tu médico tratante.
+            </p>
+            <ul class="service__tags">
+              <li>Rodilla</li>
+              <li>Hombro</li>
+              <li>Columna</li>
+            </ul>
+            <a class="service__link" href="https://wa.me/573165537861" data-wa="service" data-service="postoperatorio" data-wa-extra="Servicio de interés: rehabilitación postoperatoria">
+              Consultar por postoperatorio
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </a>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__top">
+              <span class="service__num">04</span>
+              <span class="service__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20c2-7 5-10 8-10s6 3 8 10" /><path d="M4 20h16" /><circle cx="12" cy="5" r="2" /></svg>
+              </span>
+            </div>
+            <h3>Terapia manual y movilidad</h3>
+            <p>
+              Técnicas manuales y ejercicio terapéutico para ganar rango, control y confianza en el
+              movimiento. Se combinan según lo que necesites.
+            </p>
+            <ul class="service__tags">
+              <li>Movilidad</li>
+              <li>Terapia manual</li>
+              <li>Ejercicio</li>
+            </ul>
+            <a class="service__link" href="https://wa.me/573165537861" data-wa="service" data-service="movilidad" data-wa-extra="Servicio de interés: terapia manual y movilidad">
+              Consultar por movilidad
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </a>
+          </article>
+        </div>
+
+        <div class="services__footer reveal">
+          <p>
+            <strong>También trabajamos:</strong> valoración de movimiento, dolor cervical y lumbar,
+            esguinces, tendinopatías, rehabilitación de hombro y rodilla, y acompañamiento
+            postoperatorio.
+          </p>
+          <a class="link-arrow" href="https://wa.me/573165537861" data-wa="service" data-service="otro">
+            ¿No ves tu caso? Pregúntanos
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark approach" id="enfoque">
+      <div class="approach__arc" aria-hidden="true"></div>
+      <div class="container approach__grid">
+        <div class="approach__intro">
+          <p class="eyebrow reveal">Nuestro enfoque</p>
+          <h2 class="reveal">Un plan, no una lista de sesiones.</h2>
+          <p class="lead reveal">
+            La fisioterapia no debería ser repetir lo mismo sin saber para qué. Primero entendemos
+            qué te limita, luego definimos objetivos y medimos si estás avanzando.
+          </p>
+
+          <figure class="approach__quote reveal">
+            <blockquote>
+              “Primero entendemos qué te limita. Después decidimos cómo tratarlo.”
+            </blockquote>
+            <figcaption>Nuestra forma de trabajar</figcaption>
+          </figure>
+
+          <a class="btn btn--light reveal" href="https://wa.me/573165537861" data-wa="approach" data-service="general">
+            Quiero saber cómo sería mi proceso
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </a>
+        </div>
+
+        <div class="approach__principles">
+          <article class="principle reveal">
+            <span class="principle__num">01</span>
+            <div>
+              <h3>Te escuchamos antes de tratar.</h3>
+              <p>
+                Tu historia, tus actividades y tus objetivos importan tanto como la molestia que
+                te trajo hasta aquí.
+              </p>
+            </div>
+          </article>
+          <article class="principle reveal">
+            <span class="principle__num">02</span>
+            <div>
+              <h3>Objetivos que puedes notar.</h3>
+              <p>
+                Subir escaleras, cargar a tu hijo, volver a trotar o dormir sin despertarte. Lo
+                medimos en función de tu vida, no solo del dolor.
+              </p>
+            </div>
+          </article>
+          <article class="principle reveal">
+            <span class="principle__num">03</span>
+            <div>
+              <h3>Entiende tu propio proceso.</h3>
+              <p>
+                Te explicamos qué pasa y qué puedes hacer en casa. El objetivo es que no dependas
+                de repetir sesiones sin comprender por qué.
+              </p>
+            </div>
+          </article>
+          <article class="principle reveal">
+            <span class="principle__num">04</span>
+            <div>
+              <h3>Ajustamos con evidencia.</h3>
+              <p>
+                Revisamos tu evolución y cambiamos el plan cuando hace falta. Ningún protocolo
+                reemplaza una valoración individual.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process" id="proceso">
+      <div class="container">
+        <div class="process__head">
+          <div class="section-head reveal">
+            <p class="eyebrow">Cómo empieza</p>
+            <h2>Del primer mensaje a un plan claro.</h2>
+            <p class="lead">
+              Sin compromiso y sin tener que llegar con todo resuelto. El primer paso es contar
+              qué te está limitando.
+            </p>
+          </div>
+          <a class="btn btn--primary reveal" href="https://wa.me/573165537861" data-wa="process" data-service="general">
+            Empezar por WhatsApp
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </a>
+        </div>
+
+        <ol class="process__steps">
+          <li class="process__step reveal">
+            <span class="process__num">01</span>
+            <h3>Escríbenos</h3>
+            <p>Cuéntanos qué te limita y desde cuándo. Te orientamos sobre el siguiente paso.</p>
+          </li>
+          <li class="process__step reveal">
+            <span class="process__num">02</span>
+            <h3>Evaluación inicial</h3>
+            <p>
+              Revisamos tu historia, tu movimiento y tus objetivos. Si necesitas otra valoración,
+              te lo decimos con claridad.
+            </p>
+          </li>
+          <li class="process__step reveal">
+            <span class="process__num">03</span>
+            <h3>Plan de tratamiento</h3>
+            <p>
+              Definimos frecuencia, objetivos y qué harás en casa. Sabes qué esperar antes de
+              empezar.
+            </p>
+          </li>
+          <li class="process__step reveal">
+            <span class="process__num">04</span>
+            <h3>Seguimiento</h3>
+            <p>
+              Medimos avances y ajustamos. La frecuencia y la duración se definen después de la
+              evaluación, no antes.
+            </p>
+          </li>
+        </ol>
+
+        <p class="process__note reveal">
+          <span aria-hidden="true">↳</span>
+          No prometemos un número idéntico de sesiones para todos. Cada cuerpo y cada caso tienen
+          su ritmo.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--surface faq" id="preguntas">
+      <div class="container faq__grid">
+        <div class="faq__aside">
+          <p class="eyebrow reveal">Preguntas frecuentes</p>
+          <h2 class="reveal">Lo que conviene saber antes de escribir.</h2>
+          <p class="lead reveal">
+            Si tu duda no está aquí, pregúntanos por WhatsApp. Respondemos con información concreta,
+            no con promesas.
+          </p>
+          <a class="link-arrow reveal" href="https://wa.me/573165537861" data-wa="faq" data-service="general">
+            Hacer una pregunta
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </a>
+        </div>
+
+        <div class="faq__list reveal">
+          <details name="faq">
+            <summary>¿Necesito una orden médica para ir?</summary>
+            <div class="faq__answer">
+              <p>
+                No siempre. Puedes escribirnos sin orden médica. Si durante la evaluación vemos que
+                necesitas valoración médica, imágenes o interconsulta, te lo diremos con claridad.
+              </p>
+            </div>
+          </details>
+          <details name="faq">
+            <summary>¿Qué pasa en la primera cita?</summary>
+            <div class="faq__answer">
+              <p>
+                Hablamos de tu historia y tus objetivos, valoramos tu movimiento y definimos si la
+                fisioterapia es el camino. Si no lo es, te orientamos sobre la alternativa.
+              </p>
+            </div>
+          </details>
+          <details name="faq">
+            <summary>¿Cuánto cuesta y cómo se paga?</summary>
+            <div class="faq__answer">
+              <p>
+                Los valores y las formas de pago se confirman por WhatsApp antes de agendar. No
+                publicamos precios porque dependen del servicio y de la valoración inicial.
+              </p>
+            </div>
+          </details>
+          <details name="faq">
+            <summary>¿Atienden por EPS o seguro?</summary>
+            <div class="faq__answer">
+              <p>
+                Escríbenos y te confirmamos las coberturas vigentes. Si no trabajamos con tu
+                entidad, te diremos las opciones disponibles antes de que tomes una decisión.
+              </p>
+            </div>
+          </details>
+          <details name="faq">
+            <summary>¿Dónde están ubicados?</summary>
+            <div class="faq__answer">
+              <p>
+                Estamos en <span data-site="city">Neiva</span>, Huila. Escríbenos y te compartimos
+                la dirección exacta y cómo llegar.
+              </p>
+            </div>
+          </details>
+          <details name="faq">
+            <summary>¿Qué debo llevar a la evaluación?</summary>
+            <div class="faq__answer">
+              <p>
+                Ropa cómoda, tu orden médica si la tienes y estudios o imágenes relacionadas. Si no
+                tienes nada de eso, escríbenos igual: te orientamos antes de la cita.
+              </p>
+            </div>
+          </details>
+          <details name="faq">
+            <summary>¿Atienden a domicilio?</summary>
+            <div class="faq__answer">
+              <p>
+                Escríbenos con tu zona y te confirmamos disponibilidad. La atención presencial en la
+                clínica es nuestra base; cualquier otra modalidad se coordina contigo.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <div class="contact__arc" aria-hidden="true"></div>
+      <div class="container contact__grid">
+        <div class="contact__info">
+          <p class="eyebrow reveal">El siguiente paso</p>
+          <h2 class="reveal">Cuéntanos qué te gustaría volver a hacer.</h2>
+          <p class="lead reveal">
+            Escríbenos con lo que te está limitando y desde cuándo. Te orientamos y, si tiene
+            sentido, coordinamos tu evaluación.
+          </p>
+
+          <div class="contact__actions reveal">
+            <a class="btn btn--primary btn--lg" href="https://wa.me/573165537861" data-wa="final" data-service="general">
+              <svg class="icon-wa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 11.6a8.4 8.4 0 0 1-12.4 7.5L4 20.5l1.4-4.4A8.4 8.4 0 1 1 21 11.6Z" /><path d="M8.6 8.4c.2-.4.4-.4.7-.4h.4c.2 0 .3.1.4.4l.7 1.6c.1.2 0 .4-.1.6l-.4.5c-.1.2-.2.3 0 .6.4.7 1.1 1.4 1.9 1.8.2.1.4.1.5-.1l.6-.6c.1-.2.3-.2.5-.1l1.4.7c.2.1.3.2.3.4 0 .2-.1.8-.4 1.2-.3.4-1 .7-1.7.7-1.4-.2-3.2-1.2-4.4-2.8-1-1.4-1.3-2.5-1.1-3.2.1-.4.3-.8.6-1.1Z" fill="currentColor" stroke="none" /></svg>
+              Agendar evaluación
+            </a>
+            <p class="contact__response">
+              <span class="pulse-dot pulse-dot--light" aria-hidden="true"></span>
+              <span data-site="responseNote">Te responde una persona, no un bot.</span>
+            </p>
+          </div>
+
+          <div class="contact__list">
+            <div class="contact__row">
+              <span class="contact__row-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.6a8.4 8.4 0 0 1-12.4 7.5L4 20.5l1.4-4.4A8.4 8.4 0 1 1 21 11.6Z" /></svg>
+              </span>
+              <div>
+                <strong>WhatsApp</strong>
+                <p><span data-phone>+57 316 553 7861</span></p>
+              </div>
+            </div>
+            <div class="contact__row" data-email-row>
+              <span class="contact__row-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3.5 6.5 8.5 6 8.5-6" /></svg>
+              </span>
+              <div>
+                <strong>Correo</strong>
+                <p>
+                  <a href="mailto:fisioterapeutaedwint@gmail.com" data-email>fisioterapeutaedwint@gmail.com</a>
+                </p>
+              </div>
+            </div>
+            <div class="contact__row">
+              <span class="contact__row-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z" /><circle cx="12" cy="10" r="2.5" /></svg>
+              </span>
+              <div>
+                <strong>Ubicación</strong>
+                <p><span data-address>Calle 20 #8B-35</span>, <span data-site="city">Neiva</span></p>
+                <p class="contact__row-link" data-maps-wrap>
+                  <a href="https://maps.app.goo.gl/hgFKJNpDSTxvEdN2A" data-maps-link target="_blank" rel="noopener">Cómo llegar</a>
+                </p>
+              </div>
+            </div>
+            <div class="contact__row">
+              <span class="contact__row-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
+              </span>
+              <div>
+                <strong>Horario</strong>
+                <ul class="contact__hours" data-hours>
+                  <li><strong>Mañana </strong><span>7:00 a. m. – 12:00 m.</span></li>
+                  <li><strong>Tarde </strong><span>2:00 p. m. – 7:00 p. m.</span></li>
+                </ul>
+                <p class="contact__hours-fallback" data-hours-fallback>
+                  Confirma disponibilidad por WhatsApp.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <p class="notice notice--dark" data-wa-pending hidden>
+            <strong>Vista previa:</strong> el número de WhatsApp aún no está configurado. La página
+            no simula el envío.
+          </p>
+        </div>
+
+        <div class="contact__card reveal">
+          <div class="contact__card-head">
+            <span class="contact__card-index">Formulario</span>
+            <h3>Deja tu mensaje listo.</h3>
+            <p class="small muted">
+              Completa los datos y te llevaremos a WhatsApp con el mensaje preparado. Esta página no
+              guarda tu información.
+            </p>
+          </div>
+
+          <form class="contact__form" id="contactForm" novalidate>
+            <div class="form__grid">
+              <div class="field">
+                <label for="name">Nombre</label>
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="Tu nombre" required aria-describedby="nameError" />
+                <p class="field__error" id="nameError"></p>
+              </div>
+              <div class="field">
+                <label for="phone">Teléfono</label>
+                <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="300 123 4567" required aria-describedby="phoneError" />
+                <p class="field__error" id="phoneError"></p>
+              </div>
+              <div class="field field--full">
+                <label for="service">¿Qué te gustaría consultar?</label>
+                <select id="service" name="service" required aria-describedby="serviceError">
+                  <option value="">Elige una opción</option>
+                  <option>Dolor o molestia persistente</option>
+                  <option>Lesión deportiva</option>
+                  <option>Recuperación después de una cirugía</option>
+                  <option>Movilidad o prevención</option>
+                  <option>Otra consulta</option>
+                </select>
+                <p class="field__error" id="serviceError"></p>
+              </div>
+              <div class="field field--full">
+                <label for="message">Cuéntanos un poco más <span class="field__optional">(opcional)</span></label>
+                <textarea id="message" name="message" rows="4" placeholder="Qué te limita, desde cuándo y qué te gustaría volver a hacer."></textarea>
+              </div>
+              <div class="field field--full">
+                <label class="checkbox" for="consent">
+                  <input id="consent" name="consent" type="checkbox" required aria-describedby="consentError" />
+                  <span>
+                    Autorizo el tratamiento de mis datos, incluida la información de salud que
+                    decida compartir, para recibir una respuesta. Ver
+                    <a href="privacidad.html" data-privacy-link>política de privacidad</a>.
+                  </span>
+                </label>
+                <p class="field__error" id="consentError"></p>
+              </div>
+            </div>
+
+            <button class="btn btn--primary btn--block" type="submit">
+              Preparar mensaje de WhatsApp
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </button>
+            <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+            <p class="contact__note">
+              Al continuar se abrirá WhatsApp con tu mensaje. No necesitas tener un diagnóstico para
+              escribir.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="#inicio">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none">
+                <path d="M6.5 26V15.5a9.5 9.5 0 0 1 19 0V26" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+                <path d="M16 26V13" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+                <circle cx="16" cy="26" r="2.2" fill="currentColor" />
+              </svg>
+            </span>
+            <span class="brand__text">
+              <span class="brand__name" data-site="name">EDWIN FISIOTERAPIA</span>
+              <span class="brand__tag" data-site="tagline">Movimiento y recuperación</span>
+            </span>
+          </a>
+          <p class="footer__text">
+            Fisioterapia presencial en Neiva, Huila. Evaluación, tratamiento y seguimiento para
+            volver a moverte con confianza.
+          </p>
+        </div>
+
+        <div>
+          <p class="footer__title">Explorar</p>
+          <ul class="footer__list">
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#enfoque">Enfoque</a></li>
+            <li><a href="#proceso">Proceso</a></li>
+            <li><a href="#preguntas">Preguntas</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer__title">Contacto</p>
+          <ul class="footer__list">
+            <li><a href="https://wa.me/573165537861" data-wa="footer" data-service="general">WhatsApp</a></li>
+            <li><span data-phone>+57 316 553 7861</span></li>
+            <li><span data-address>Calle 20 #8B-35</span></li>
+            <li><span data-site="city">Neiva</span>, <span data-site="department">Huila</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© <span id="year">2026</span> <span data-site="name">EDWIN FISIOTERAPIA</span>. Todos los derechos reservados.</p>
+        <p>
+          <a href="privacidad.html" data-privacy-link>Política de privacidad</a>
+          <span aria-hidden="true"> / </span>
+          <a href="#inicio">Volver arriba</a>
+        </p>
+      </div>
+
+      <p class="footer__wordmark" aria-hidden="true"></p>
+    </div>
+  </footer>
+
+  <aside class="wa-float-dock" aria-label="Contacto rápido por WhatsApp">
+    <a class="wa-float" href="https://wa.me/573165537861" data-wa="floating" data-service="general" aria-label="Escribir por WhatsApp" title="Escribir por WhatsApp">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 11.6a8.4 8.4 0 0 1-12.4 7.5L4 20.5l1.4-4.4A8.4 8.4 0 1 1 21 11.6Z" /><path d="M8.6 8.4c.2-.4.4-.4.7-.4h.4c.2 0 .3.1.4.4l.7 1.6c.1.2 0 .4-.1.6l-.4.5c-.1.2-.2.3 0 .6.4.7 1.1 1.4 1.9 1.8.2.1.4.1.5-.1l.6-.6c.1-.2.3-.2.5-.1l1.4.7c.2.1.3.2.3.4 0 .2-.1.8-.4 1.2-.3.4-1 .7-1.7.7-1.4-.2-3.2-1.2-4.4-2.8-1-1.4-1.3-2.5-1.1-3.2.1-.4.3-.8.6-1.1Z" fill="currentColor" stroke="none" /></svg>
+    </a>
+  </aside>
+
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

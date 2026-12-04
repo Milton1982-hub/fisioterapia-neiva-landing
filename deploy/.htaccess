@@ -1,0 +1,65 @@
+# EDWIN FISIOTERAPIA — configuración para Apache / cPanel (GoDaddy Linux).
+# Este archivo se copia automáticamente a dist/ en cada build.
+
+Options -Indexes
+DirectoryIndex index.html
+
+# --- HTTPS obligatorio -------------------------------------------------------
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  RewriteCond %{HTTPS} !=on
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # Quita la barra final en rutas de archivo (evita /index.html/)
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^(.+)/$ /$1 [L,R=301]
+
+  # --- Opcional: unificar www y dominio raíz -------------------------------
+  # La canonical del sitio usa el dominio SIN www. Si quieres que www
+  # redirija al dominio raíz, descomenta las dos líneas siguientes y
+  # reemplaza tudominio.com por tu dominio real.
+  #
+  # RewriteCond %{HTTP_HOST} ^www\.tudominio\.com$ [NC]
+  # RewriteRule ^ https://tudominio.com%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+# --- Página 404 --------------------------------------------------------------
+ErrorDocument 404 /404.html
+
+# --- Compresión --------------------------------------------------------------
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml
+  AddOutputFilterByType DEFLATE application/javascript application/json
+  AddOutputFilterByType DEFLATE application/xml image/svg+xml
+</IfModule>
+
+# --- Caché -------------------------------------------------------------------
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+
+<IfModule mod_headers.c>
+  # El HTML siempre se revalida para que los cambios se vean al instante.
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>
+
+# --- Tipos MIME que algunos servidores no traen ------------------------------
+<IfModule mod_mime.c>
+  AddType image/webp .webp
+  AddType font/woff2 .woff2
+</IfModule>

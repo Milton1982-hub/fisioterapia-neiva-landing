@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Página no encontrada | EDWIN FISIOTERAPIA</title>
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#f3f1ea" />
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/assets/fonts/fonts.css" />
+  <link rel="stylesheet" href="/assets/css/tokens.css" />
+  <link rel="stylesheet" href="/assets/css/base.css" />
+  <style>
+    .notfound {
+      display: grid;
+      place-items: center;
+      min-height: 100svh;
+      padding: 2rem 1.25rem;
+      background:
+        radial-gradient(ellipse 60% 50% at 50% 0%, rgba(226, 96, 69, 0.14), transparent 70%),
+        var(--bg);
+    }
+
+    .notfound__box {
+      width: min(34rem, 100%);
+      text-align: center;
+    }
+
+    .notfound__code {
+      display: block;
+      color: var(--accent);
+      font-family: var(--font-display);
+      font-size: clamp(4.5rem, 16vw, 8rem);
+      line-height: 0.8;
+      letter-spacing: -0.05em;
+    }
+
+    .notfound h1 {
+      margin: 1.25rem 0 0.75rem;
+      font-family: var(--font-display);
+      font-size: clamp(1.9rem, 1.2rem + 2.6vw, 2.9rem);
+      font-weight: 400;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+    }
+
+    .notfound p {
+      margin: 0 auto 1.75rem;
+      max-width: 34ch;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .notfound__actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+    }
+
+    .notfound__actions a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2.9rem;
+      padding: 0.75rem 1.4rem;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .notfound__actions a:first-child {
+      background: var(--pine);
+      color: var(--on-dark);
+    }
+
+    .notfound__actions a:first-child:hover {
+      background: var(--pine-2);
+    }
+
+    .notfound__actions a:last-child {
+      border-color: var(--line-strong);
+      color: var(--ink);
+    }
+
+    .notfound__actions a:last-child:hover {
+      border-color: var(--ink);
+    }
+
+    .notfound__actions a:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 3px;
+    }
+  </style>
+</head>
+<body>
+  <main class="notfound">
+    <div class="notfound__box">
+      <span class="notfound__code" aria-hidden="true">404</span>
+      <h1>No encontramos esta página</h1>
+      <p>
+        Puede que el enlace haya cambiado o que la dirección esté mal escrita. Desde el inicio
+        puedes ver los servicios y agendar tu evaluación por WhatsApp.
+      </p>
+      <div class="notfound__actions">
+        <a href="/">Volver al inicio</a>
+        <a href="/#contacto">Ir a contacto</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

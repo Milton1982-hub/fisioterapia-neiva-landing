@@ -1,0 +1,15 @@
+{
+  "name": "fisioterapia-neiva-landing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Landing de WhatsApp para EDWIN FISIOTERAPIA en Neiva, construida con el método LP-6.",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node server.mjs",
+    "preview": "node build.mjs && node server.mjs",
+    "check": "node --check assets/js/main.js && node --check assets/js/site.config.js && node build.mjs",
+    "package": "node build.mjs && node scripts/empaquetar.mjs",
+    "dominio": "node scripts/configurar-dominio.mjs"
+  }
+}

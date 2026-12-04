@@ -1,0 +1,9 @@
+dist/
+herramientas/
+hero-ref/
+deploy.zip
+*.zip
+__manifest.json
+holograma-test.b64
+node_modules/
+.DS_Store
