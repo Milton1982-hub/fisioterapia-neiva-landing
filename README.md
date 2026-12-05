@@ -61,7 +61,7 @@ Todo lo comercial se cambia en `assets/js/site.config.js`:
 | `address`, `mapsUrl` | Dirección y mapa | `Calle 20 #8B-35` + Google Maps |
 | `email` | Correo de contacto | `fisioterapeutaedwint@gmail.com` |
 | `url` | Dominio final para canonical, OG y schema | **Pendiente** (dominio de ejemplo) |
-| `hours`, `openingHours` | Horarios visibles y schema | Mañana y tarde visibles; días pendientes |
+| `hours`, `openingHours` | Horarios visibles y schema | Lunes a sábado, 7:00–12:00 y 14:00–19:00 |
 | `seo.indexable` | Indexación y sitemap | `false` (vista previa) |
 | `legal.privacyUrl` | Enlace a la política | `privacidad.html` |
 
@@ -84,7 +84,7 @@ no simula el envío.
 
 ## Publicación
 
-1. Confirmar el dominio final en `url` y los días de atención en `openingHours`.
+1. Confirmar el dominio final en `url` (los días de atención ya están en `openingHours`).
 2. Validar el alcance clínico y la política de privacidad.
 3. Cambiar `seo.indexable` a `true`.
 4. Ejecutar `npm.cmd run package`: compila y crea `edwin-fisioterapia-web.zip`.

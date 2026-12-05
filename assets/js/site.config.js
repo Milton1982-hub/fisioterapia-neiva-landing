@@ -4,7 +4,7 @@
  * horarios, correo, dominio y mensajes de WhatsApp.
  *
  * Marca [P] = pendiente de confirmar con la clínica.
- * Antes de publicar solo falta el dominio final y la validación de días de atención.
+ * Antes de publicar faltan el dominio final y las validaciones de contenido clínico y legal.
  */
 
 export const SITE = {
@@ -29,13 +29,24 @@ export const SITE = {
   url: "https://fisioterapia-neiva.example",
 
   responseNote: "Te responde una persona, no un bot.",
-  // Horarios de atención. Los días hábiles siguen pendientes de confirmar.
+  // Horarios de atención: lunes a sábado, en dos franjas.
   hours: [
-    { days: "Mañana", time: "7:00 a. m. – 12:00 m." },
-    { days: "Tarde", time: "2:00 p. m. – 7:00 p. m." },
+    { days: "Lunes a sábado · Mañana", time: "7:00 a. m. – 12:00 m." },
+    { days: "Lunes a sábado · Tarde", time: "2:00 p. m. – 7:00 p. m." },
   ],
-  // [P] Días de atención pendientes: sin ellos el schema no puede declarar horarios.
-  openingHours: [],
+  // Días confirmados para el esquema (schema.org espera nombres de días en inglés).
+  openingHours: [
+    {
+      days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      opens: "07:00",
+      closes: "12:00",
+    },
+    {
+      days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      opens: "14:00",
+      closes: "19:00",
+    },
+  ],
 
   social: {},
 

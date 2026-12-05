@@ -59,7 +59,7 @@ El formulario no envía datos a un servidor: compone un mensaje y abre WhatsApp.
 ## 8. Pendientes que bloquean la publicación
 
 1. Dominio final.
-2. Días de atención para completar `openingHours`.
+2. ~~Días de atención para completar `openingHours`.~~ Confirmados: lunes a sábado.
 3. Logo oficial, si existe.
 4. Servicios y alcance clínico confirmados.
 5. Validación de la política de privacidad y responsable del tratamiento.

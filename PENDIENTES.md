@@ -12,7 +12,7 @@ ejemplo o contenido clínico sin validar. Todo se configura en `assets/js/site.c
 | 3 | Logo oficial (si existe) | `assets/img/` + header/footer | Marca tipográfica provisional | Clínica / diseño |
 | 4 | Dirección exacta | `address` | Configurada: `Calle 20 #8B-35` | Clínica |
 | 5 | Enlace de Google Maps | `mapsUrl` | Configurado | Clínica |
-| 6 | Horarios de atención | `hours`, `openingHours` | Horas cargadas; **días pendientes** | Clínica |
+| 6 | Horarios de atención | `hours`, `openingHours` | Configurados: lunes a sábado, 7:00–12:00 y 14:00–19:00 | Clínica |
 | 7 | Teléfono visible | `phoneDisplay` | Se deriva del WhatsApp | Clínica |
 | 8 | Correo de contacto | `email` | Configurado: `fisioterapeutaedwint@gmail.com` | Clínica |
 | 9 | Dominio final | `url` | **Pendiente**: `fisioterapia-neiva.example` | Clínica |
@@ -20,9 +20,8 @@ ejemplo o contenido clínico sin validar. Todo se configura en `assets/js/site.c
 
 El dominio es lo único que mantiene la barra de vista previa y el `noindex`. El cliente ya tiene el
 dominio: falta escribirlo con `npm.cmd run dominio -- tudominio.com`, que fija la URL, activa la
-indexación y genera el ZIP de publicación. Los días de atención deben confirmarse para poder declarar
-`openingHours` en el schema; la página ya muestra las franjas de mañana y tarde, pero no afirma en
-qué días aplican.
+indexación y genera el ZIP de publicación. Los días de atención ya están confirmados (lunes a
+sábado) y declarados en `openingHours` dentro del esquema.
 
 ## 2. Validaciones de contenido
 
