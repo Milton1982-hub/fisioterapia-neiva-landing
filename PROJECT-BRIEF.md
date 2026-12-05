@@ -6,7 +6,7 @@
 - **Ciudad:** Neiva, Huila, Colombia.
 - **Nombre comercial:** EDWIN FISIOTERAPIA.
 - **Dirección:** Calle 20 #8B-35, Neiva, Huila.
-- **WhatsApp:** 316 553 7861 (+57 316 553 7861).
+- **WhatsApp:** 118 539 354 (+57 118 539 354).
 - **Correo:** fisioterapeutaedwint@gmail.com.
 - **Horarios:** 7:00 a. m. – 12:00 m. y 2:00 p. m. – 7:00 p. m. `[P]` Días de atención pendientes.
 - **Tarifas y coberturas:** `[P]` Pendientes. No se publican precios ni convenios.

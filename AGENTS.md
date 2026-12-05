@@ -39,7 +39,7 @@ El servidor sirve `dist/`, así que hay que recompilar después de cada cambio.
 
 ## Comportamiento con datos pendientes
 
-Estado actual: `whatsapp` es `573165537861`, la dirección y el correo están configurados y la marca es
+Estado actual: `whatsapp` es `573118539354`, la dirección y el correo están configurados y la marca es
 `EDWIN FISIOTERAPIA`. El preview sigue activo solo por el dominio `.example`.
 
 - `PLACEHOLDER_WHATSAPP = "573000000000"` sigue siendo el valor que activa el modo seguro.

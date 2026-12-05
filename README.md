@@ -56,7 +56,7 @@ Todo lo comercial se cambia en `assets/js/site.config.js`:
 | Campo | Uso | Estado actual |
 | --- | --- | --- |
 | `name`, `tagline` | Marca en header, footer, metadatos y schema | `EDWIN FISIOTERAPIA` |
-| `whatsapp` | Número internacional, solo dígitos | `573165537861` |
+| `whatsapp` | Número internacional, solo dígitos | `573118539354` |
 | `phoneDisplay` | Teléfono visible | Vacío: se deriva del WhatsApp |
 | `address`, `mapsUrl` | Dirección y mapa | `Calle 20 #8B-35` + Google Maps |
 | `email` | Correo de contacto | `fisioterapeutaedwint@gmail.com` |
@@ -67,8 +67,8 @@ Todo lo comercial se cambia en `assets/js/site.config.js`:
 
 Con el WhatsApp real:
 
-- los 16 CTA abren `https://wa.me/573165537861` con un mensaje adaptado al contexto;
-- el teléfono muestra `+57 316 553 7861`;
+- los 16 CTA abren `https://wa.me/573118539354` con un mensaje adaptado al contexto;
+- el teléfono muestra `+57 118 539 354`;
 - la dirección muestra `Calle 20 #8B-35, Neiva`;
 - el correo abre `mailto:fisioterapeutaedwint@gmail.com`;
 - “Cómo llegar” usa el enlace de Google Maps;

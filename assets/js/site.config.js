@@ -21,7 +21,7 @@ export const SITE = {
   // Teléfono visible. Si queda vacío y hay WhatsApp, se usa el número internacional.
   phoneDisplay: "",
   // Solo dígitos, con indicativo de país.
-  whatsapp: "573165537861",
+  whatsapp: "573118539354",
   email: "fisioterapeutaedwint@gmail.com",
 
   // [P] Dominio final. Se usa para canonical, OG y JSON-LD.

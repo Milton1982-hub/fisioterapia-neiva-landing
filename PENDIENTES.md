@@ -7,7 +7,7 @@ ejemplo o contenido clínico sin validar. Todo se configura en `assets/js/site.c
 
 | # | Dato | Dónde | Estado | Responsable |
 | --- | --- | --- | --- | --- |
-| 1 | Número de WhatsApp real, con indicativo `57` | `whatsapp` | Configurado: `573165537861` | Clínica |
+| 1 | Número de WhatsApp real, con indicativo `57` | `whatsapp` | Configurado: `573118539354` | Clínica |
 | 2 | Nombre comercial definitivo | `name` | Configurado: `EDWIN FISIOTERAPIA` | Clínica |
 | 3 | Logo oficial (si existe) | `assets/img/` + header/footer | Marca tipográfica provisional | Clínica / diseño |
 | 4 | Dirección exacta | `address` | Configurada: `Calle 20 #8B-35` | Clínica |
